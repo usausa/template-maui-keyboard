@@ -22,10 +22,7 @@
     "ScaleTransform", "SkewTransform", "RotateTransform", "TranslateTransform",
     "Trigger", "Condition", "Setter", "On",
     "s:MapToTextEntry", "s:MapToColorEntry", "s:MapToBoolEntry",
-    "converters:MapToToneEntry", "converters:MapToIntEntry", "converters:FlagsTextEntry",
-    "converters:ClockTextConverter", "converters:MinuteTextConverter",
-    "mct:MaskedBehavior",
-    "clam:CategoryAxis", "clam:DateTimeAxis", "clam:NumericAxis", "clam:ChartThreshold"
+    "mct:MaskedBehavior"
   ],
   "rootElementWrap": "default",
 
@@ -42,41 +39,12 @@
     "xmlns:android",
     "xmlns:ios",
 
-    // .NET and MAUI APIs
-    "xmlns:logging",
-    "xmlns:devices",
-    "xmlns:networking",
-
     // Smart
     "xmlns:s",
     "xmlns:navigation",
 
-    // Clam and MauiComponents
-    "xmlns:clam",
-    "xmlns:cm",
-    "xmlns:cmc",
-
     // Community Toolkit
     "xmlns:mct",
-    "xmlns:camera",
-
-    // Syncfusion Toolkit
-    "xmlns:sf",
-    "xmlns:charts",
-    "xmlns:drawer",
-    "xmlns:spark",
-    "xmlns:sunburst",
-
-    // Maps, Markdown, PDF and barcode
-    "xmlns:maps",
-    "xmlns:mapsui",
-    "xmlns:markdown",
-    "xmlns:pdf",
-    "xmlns:scanner",
-
-    // SkiaSharp
-    "xmlns:skia",
-    "xmlns:extended",
 
     // Resources
     "xmlns:fonts",
@@ -84,6 +52,7 @@
 
     // Application
     "xmlns:application",
+    "xmlns:local",
     "xmlns:shell",
     "xmlns:diagnostics",
 
@@ -92,12 +61,8 @@
     "xmlns:behaviors",
     "xmlns:controls",
     "xmlns:converters",
-    "xmlns:drawing",
     "xmlns:effects",
     "xmlns:markup",
-
-    // Graphics
-    "xmlns:scene",
 
     // Domain and logic
     "xmlns:domain",
@@ -115,10 +80,9 @@
     // Models
     "xmlns:models",
     "xmlns:entity",
-    "xmlns:app",
-    "xmlns:sample",
 
-    // Modules
+    // Views and modules
+    "xmlns:views",
     "xmlns:modules",
     "xmlns:module",
 
@@ -183,6 +147,7 @@
     "shell:ShellProperty.StatusBarColor",
     "shell:ShellProperty.StatusBarStyle",
 
+    // Busy overlay
     "shell:ShellProperty.BusyOverlay",
 
     // Size
@@ -193,25 +158,8 @@
     // Platform-specific and attached properties
     "android:*",
     "ios:*",
-    "cm:*",
-    "cmc:*",
     "mct:*",
     "controls:*",
-    "behaviors:AnimationOption.EnterAnimation",
-    "behaviors:AnimationOption.EnterDelay",
-    "behaviors:AnimationOption.Wave",
-    "behaviors:AnimationOption.WaveDelay",
-    "behaviors:AnimationOption.Ripple",
-    "behaviors:AnimationOption.RippleDelay",
-    "behaviors:LabelOption.CountUpDuration",
-    "behaviors:LabelOption.CountUpFormat",
-    "behaviors:LabelOption.CountUpValue",
-    "behaviors:GestureOption.PinchEnabled",
-    "behaviors:GestureOption.PanEnabled",
-    "behaviors:GestureOption.MinScale",
-    "behaviors:GestureOption.MaxScale",
-    "behaviors:GestureOption.ZoomScale",
-    "behaviors:GestureOption.ZoomOffset",
     "behaviors:*",
     "s:*",
     "effects:*",
@@ -227,16 +175,9 @@
     "ItemSpacing, HorizontalItemSpacing, VerticalItemSpacing",
     "HorizontalOptions, VerticalOptions",
     "HorizontalTextAlignment, VerticalTextAlignment, HorizontalContentAlignment, VerticalContentAlignment, Panel.ZIndex",
-    "Alignment, VerticalAlignment",
 
     // Items and sources
     "ItemsSource",
-    "ValueAccessors",
-    "XKey, YKey",
-    "YAxis",
-    "StackGroup",
-    "XBindingPath, YBindingPath",
-    "RowKey, ColumnKey, ValueKey",
     "ItemDisplayBinding",
     "BindableLayout.ItemsSource",
     "BindableLayout.ItemTemplate",
@@ -286,7 +227,6 @@
     "Binding",
     "Path, Converter, StringFormat, TargetNullValue",
     "Value",
-    "TrendValues",
     "Date",
     "Time",
     "Minimum, Maximum",
@@ -299,7 +239,6 @@
     "Label",
     "Icon, IconColor",
     "Text",
-    "CenterLabel, CenterText",
     "Content",
     "Glyph",
     "Size",
@@ -335,35 +274,10 @@
     "MaxLength",
     "ReturnType, ReturnCommand",
 
-    // Animation switch
-    "IsAnimationEnabled",
-
-    // Gauge and switch
-    "GaugeColor",
-    "ValueColor",
-    "MaxSpeed",
-    "Speed",
-    "OnText, OffText",
-
     // Control-specific
-    "CurrentStep, TotalSteps",
     "MinimumValue, MaximumValue",
-    "OffsetX, OffsetY",
     "TranslateX, TranslateY",
-    "Unit, UnitPosition",
-    "ValueFormat, ValueVisible",
-    "StartValue, StartColor",
-    "EndValue, EndColor",
-    "MarkerMode, MarkerSize",
-    "ShowMarkers",
-    "DashPattern",
-    "LiveIndicatorVisible",
-    "AllowSorting, AllowResizing",
-    "IsBoolean",
     "IsReadOnly",
-    "Text1, Text2, Text3",
-    "StartAngle, SweepAngle",
-    "DrawerWidth, DrawerHeaderHeight, DrawerFooterHeight",
 
     // Tooltip
     "ToolTipProperties.Text",
