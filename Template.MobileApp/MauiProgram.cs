@@ -241,7 +241,6 @@ public static partial class MauiProgram
         services.AddComponentsScreen();
         services.AddComponentsLocation();
         services.AddComponentsSpeech();
-        services.AddCommunication();
 
         // Messenger
         services.AddSingleton<IReactiveMessenger>(ReactiveMessenger.Default);

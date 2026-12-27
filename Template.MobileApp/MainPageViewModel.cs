@@ -77,7 +77,7 @@ public sealed class MainPageViewModel : ExtendViewModelBase, IShellControl, IApp
             log.DebugScreenStateChanged(x.ScreenOn);
             if (x.ScreenOn)
             {
-                await dialog.Toast("Screen on", true);
+                await dialog.ToastAsync("Screen on", true);
             }
         }));
         // ReSharper restore AsyncVoidLambda
